@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009364573088",
+    "project_id": "fire-base-b7994",
+    "storage_bucket": "fire-base-b7994.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009364573088:android:9d816d9fcd0b102cb6a2c5",
+        "android_client_info": {
+          "package_name": "com.stanslous_musaya.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtnLguxsO9o9j6ya5v8-kCYPiCbjWMA6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
